@@ -93,7 +93,7 @@ manage public mods, tune settings and stay up to date.
   folder.
 - **Suspension fix** — wheels and body no longer sink into the ground or objects
   on hard cornering and landings.
-- **Car collision fix** — cars no longer sink into each other in collisions.
+- **Car collision fix** — built-in mod, always enabled: cars no longer sink into each other in collisions.
 - **Fast load** — faster map loading without changing visuals; an optional
   general setting skips shadow baking for even faster loading.
 - **[DXVK](https://github.com/doitsujin/dxvk)** — improved graphics for modern
@@ -249,7 +249,7 @@ the networking rework, severe player desyncs are possible in online games.
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
 - **Suspension fix** — колёса и кузов не проваливаются при контактах и приземлениях.
-- **Исправление столкновений** — машины не проваливаются друг в друга при столкновениях.
+- **Исправление столкновений** — встроенный мод, всегда включён: машины не проваливаются друг в друга при столкновениях.
 - **Быстрая загрузка** (Fast load) — более быстрая загрузка карт без изменения внешнего вида;
   в общих настройках можно включить пропуск запекания теней для ещё более быстрой загрузки.
 - **[DXVK](https://github.com/doitsujin/dxvk)** — улучшенная графика для современных
