@@ -37,15 +37,15 @@
 
 ### 🎮 About the project
 
-**Modtool** is a mod and improvements manager for the Steam version of Crashday.
-One window for launching the game, managing mods, settings and updates.
+**Modtool** — everything for **Crashday (Steam)** in one window: launch the game,
+manage public mods, tune settings and stay up to date.
 
-- 🔄 automatic update checks and installation;
-- 🛠 game file verification and repair;
-- ⚙ graphics, chat and interface settings;
-- 🌐 community master server (required) and local networking.
+- 🔄 **Updates** — automatic checks and installation from GitHub Releases.
+- 🛠 **Reliability** — game file verification and repair.
+- ⚙ **Comfort** — graphics, chat, interface and map-loading settings.
+- 🌐 **Multiplayer** — community master server, Steam and local network together.
 
-> The installed **Crashday** game (Steam version) is required.
+> Requires the installed Steam version of **Crashday**.
 
 > [!WARNING]
 > The build is under active development: bugs, crashes and errors are possible.
@@ -93,6 +93,8 @@ One window for launching the game, managing mods, settings and updates.
   folder.
 - **Suspension fix** — wheels and body no longer sink into the ground or objects
   on hard cornering and landings.
+- **Fast load** — faster map loading without changing visuals; an optional
+  general setting skips shadow baking for even faster loading.
 - **[DXVK](https://github.com/doitsujin/dxvk)** — improved graphics for modern
   PCs, disabled by default. On RTX 40/50, limit FPS (60/120/144/165/240) if
   textures flicker.
@@ -193,14 +195,15 @@ the networking rework, severe player desyncs are possible in online games.
 
 ### 🎮 О проекте
 
-**Modtool** — менеджер модов и улучшений для Steam-версии Crashday. В одном окне: запуск игры, управление модами, настройки и обновления.
+**Modtool** — всё для **Crashday (Steam)** в одном окне: запуск игры, публичные
+моды, удобные настройки и обновления.
 
-- 🔄 автоматическая проверка и установка обновлений;
-- 🛠 проверка и восстановление файлов игры;
-- ⚙ настройки графики, чата и интерфейса;
-- 🌐 мастер-сервер сообщества (обязателен) и локальная сеть.
+- 🔄 **Обновления** — автоматическая проверка и установка через GitHub Releases.
+- 🛠 **Надёжность** — проверка и восстановление файлов игры.
+- ⚙ **Комфорт** — настройки графики, чата, интерфейса и загрузки карт.
+- 🌐 **Мультиплеер** — мастер-сервер сообщества, Steam и локальная сеть вместе.
 
-> Для игры нужна установленная **Crashday** (Steam-версия).
+> Нужна установленная **Crashday** (Steam-версия).
 
 > [!WARNING]
 > Сборка находится в активной разработке: возможны баги, вылеты и ошибки.
@@ -245,6 +248,8 @@ the networking rework, severe player desyncs are possible in online games.
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
 - **Suspension fix** — колёса и кузов не проваливаются при контактах и приземлениях.
+- **Fast load** — более быстрая загрузка карт без изменения внешнего вида;
+  в общих настройках можно включить пропуск запекания теней для ещё более быстрой загрузки.
 - **[DXVK](https://github.com/doitsujin/dxvk)** — улучшенная графика для современных
   ПК, по умолчанию выключена. На RTX 40/50 при мигании текстур ограничьте FPS
   (60/120/144/165/240).
