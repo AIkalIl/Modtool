@@ -1,7 +1,7 @@
-CRASHDay REV / MODTOOL — THIRD-PARTY NOTICES
+MODTOOL — THIRD-PARTY NOTICES
 ============================================
 
-The proprietary license in LICENSE applies to original Crashday Rev / Modtool
+The proprietary license in LICENSE applies to original Modtool
 code, binaries, packaging and documentation. Third-party components included
 with or used by the Software remain under their own licenses. Nothing in the
 LICENSE restricts rights expressly granted by those third-party licenses.
@@ -15,7 +15,7 @@ Project: https://github.com/doitsujin/dxvk
 License: zlib
 
 The DXVK author and contributors did not participate in the development of
-Crashday Rev; DXVK is used only as an optional third-party component.
+Modtool; DXVK is used only as an optional third-party component.
 
 This software is provided 'as-is', without any express or implied
 warranty. In no event will the authors be held liable for any damages
@@ -84,7 +84,7 @@ Project: https://github.com/fxkCD/CDRE_WidescreenFix
 Modtool contains an independent runtime implementation of the 16:9 / 21:9
 projection widescreen fix for Crashday 1.5.44, based on the approach/ideas of
 the CDRE_WidescreenFix project. The author of CDRE_WidescreenFix did not
-participate in the development of Crashday Rev and is not affiliated with it;
+participate in the development of Modtool and is not affiliated with it;
 the original project, its name and related materials remain the property of
 their author and are credited here. No separate CDRE_WidescreenFix mod package
 is redistributed in this repository.
@@ -92,7 +92,7 @@ is redistributed in this repository.
 --------------------------------------------------------------------------
 Rust components (cdnet transport and support crates)
 --------------------------------------------------------------------------
-cdnet: Copyright (c) Crashday Rev contributors.
+cdnet: Copyright (c) Modtool contributors.
 License: MIT OR Apache-2.0 (see Cargo.toml in the project sources, not published).
 Third-party Rust crates used by compiled binaries (for example socket2 and
 their transitive dependencies) are distributed under their respective
