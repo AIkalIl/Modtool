@@ -7,6 +7,7 @@
 <img src="assets/badge-version.svg" alt="Modtool 1.04">
 <img src="assets/badge-updater.svg" alt="Updates: GitHub Releases">
 <img src="assets/badge-platform.svg" alt="Windows · Crashday">
+<img src="assets/badge-language.svg" alt="Languages: Russian, English">
 <img src="assets/badge-license.svg" alt="Strict proprietary license">
 
 <br><br>
@@ -52,6 +53,17 @@
 > **Мастер-сервер пока включается изредка, для тестов.** Режим **24/7** будет
 > включён только после выхода стабильной версии игры. Подробности и анонсы —
 > в Telegram: **[t.me/crashday](https://t.me/crashday)**.
+
+### 🌐 Языки
+
+| Что | Русский | English |
+|---|---|---|
+| Интерфейс Modtool (авто по языку Windows + кнопка) | ✅ | ✅ |
+| Справка и настройки Modtool | ✅ | ✅ |
+| README на GitHub | ✅ | ✅ |
+| Описания релизов | ✅ | ✅ |
+| README в архиве | ✅ | ✅ |
+| Лицензия | ✅ (юридический текст) | ✅ (English summary) |
 
 ### 📦 Что входит в сборку
 
@@ -187,6 +199,17 @@ One window for launching the game, managing mods, settings and updates.
 > **The master server is currently started occasionally for testing only.**
 > **24/7** operation will be enabled after the stable game release. Details and
 > announcements: **[t.me/crashday](https://t.me/crashday)**.
+
+### 🌐 Languages
+
+| What | Russian | English |
+|---|---|---|
+| Modtool interface (auto by Windows language + switch button) | ✅ | ✅ |
+| Modtool help and settings | ✅ | ✅ |
+| GitHub README | ✅ | ✅ |
+| Release notes | ✅ | ✅ |
+| README in the archive | ✅ | ✅ |
+| License | ✅ (binding legal text) | ✅ (English summary) |
 
 ### 📦 What's included
 
