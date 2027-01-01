@@ -34,7 +34,7 @@ Crashday. В одном окне: запуск игры, управление м
 - 🔄 автоматическая проверка и установка обновлений;
 - 🛠 проверка и восстановление файлов игры;
 - ⚙ настройки графики, чата и интерфейса;
-- 🌐 наш мастер-сервер и локальная сеть.
+- 🌐 наш мастер-сервер (обязателен) и локальная сеть.
 
 > Для игры нужна установленная **Crashday** (Steam-версия).
 
@@ -44,8 +44,8 @@ Crashday. В одном окне: запуск игры, управление м
 
 ## 📦 Что входит в сборку
 
-- **Наш мастер-сервер** — лобби до 16 игроков, чат с переводом, голос, эмоции,
-  иконки и честный ping.
+- **Наш мастер-сервер (обязателен, не отключается)** — лобби до 16 игроков,
+  чат с переводом, голос, эмоции, иконки и честный ping.
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
 - **Suspension fix** — колёса и кузов не проваливаются при контактах и приземлениях.
@@ -114,6 +114,7 @@ Crashday (Steam). Download the latest build from
 to the game and run `modtool.exe`.
 
 - Manage public mods, verify/repair game files, configure the game and install updates.
+  Our master server is a required part of the build and cannot be disabled.
 - The master server is currently started occasionally for testing only; 24/7
   operation will be enabled after the stable game release. Details:
   [t.me/crashday](https://t.me/crashday).
