@@ -40,7 +40,6 @@
 **Modtool** is a mod and improvements manager for the Steam version of Crashday.
 One window for launching the game, managing mods, settings and updates.
 
-- ✅ convenient public mod management;
 - 🔄 automatic update checks and installation;
 - 🛠 game file verification and repair;
 - ⚙ graphics, chat and interface settings;
@@ -196,7 +195,6 @@ the networking rework, severe player desyncs are possible in online games.
 
 **Modtool** — менеджер модов и улучшений для Steam-версии Crashday. В одном окне: запуск игры, управление модами, настройки и обновления.
 
-- ✅ удобное управление публичными модами;
 - 🔄 автоматическая проверка и установка обновлений;
 - 🛠 проверка и восстановление файлов игры;
 - ⚙ настройки графики, чата и интерфейса;
