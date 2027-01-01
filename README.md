@@ -53,6 +53,7 @@
   чат с переводом, голос, эмоции, иконки и честный ping.
 - **Локальная игра** — локальный режим через **Radmin VPN** и другие программы
   (виртуальная локальная сеть или прямое подключение).
+- **Steam-мультиплеер, наш мастер-сервер и локальный режим работают одновременно.**
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
 - **Suspension fix** — колёса и кузов не проваливаются при контактах и приземлениях.
@@ -75,6 +76,7 @@
 - **Мультиплеер:** до 16 игроков, чат с фото и эмоциями, перевод, голос и
   голосовой набор, иконки игроков, выбор правил игры, стабильные матчи и
   передача хоста; локальный режим через Radmin VPN и другие программы.
+  Steam-мультиплеер, наш мастер-сервер и локальный режим работают одновременно.
 - **Modtool:** проверка и восстановление файлов игры, обновления через GitHub,
   удобный интерфейс и справка, обязательные полезные моды (папки карт, перенос
   данных, мастер-сервер).
@@ -161,7 +163,8 @@ to the game and run `modtool.exe`.
 - Manage public mods, verify/repair game files, configure the game and install updates.
   Our master server is a required part of the build and cannot be disabled.
 - Local multiplayer is available through Radmin VPN and similar programs
-  (virtual LAN or direct connection).
+  (virtual LAN or direct connection). Steam multiplayer, our master server and
+  local mode work simultaneously.
 - Improvements cover both Steam mode (chat translation, lobby notices, chat UI,
   widescreen fix, music folder, crash fixes) and our master server (up to 16
   players, voice, emotes, player icons, game rules).
