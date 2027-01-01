@@ -38,6 +38,10 @@ Crashday. В одном окне: запуск игры, управление м
 
 > Для игры нужна установленная **Crashday** (Steam-версия).
 
+> [!WARNING]
+> Сборка находится в активной разработке: возможны баги, вылеты и ошибки.
+> Сохраняйте резервные копии сохранений и настроек.
+
 > **Мастер-сервер пока включается изредка, для тестов.** Режим **24/7** будет
 > включён только после выхода стабильной версии игры. Подробности и анонсы —
 > в Telegram: **[t.me/crashday](https://t.me/crashday)**.
@@ -53,12 +57,16 @@ Crashday. В одном окне: запуск игры, управление м
   выключен. На RTX 40/50 при мигании текстур ограничьте FPS (60/120/144/165/240).
 - **Машина в меню** — выбор машины, деталей, цвета и колёс в главном меню.
 
-## 🙏 Авторы
+## 📚 Сторонние проекты
+
+Авторы этих проектов **не участвовали** в разработке Crashday Rev и не
+сотрудничают с проектом — они указаны только как источники идей и сторонних
+компонентов.
 
 - **[DXVK](https://github.com/doitsujin/dxvk)** — Philip Rebohle (doitsujin) и
-  участники проекта.
+  участники проекта; используется как опциональный сторонний компонент.
 - **[CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix)** — Fixik
-  (Свинота), идея и база вайдскрин-фикса.
+  (Свинота); идея и база вайдскрин-фикса.
 - Сторонние компоненты — в [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
 
 ## 💾 Установка
@@ -115,11 +123,15 @@ to the game and run `modtool.exe`.
 
 - Manage public mods, verify/repair game files, configure the game and install updates.
   Our master server is a required part of the build and cannot be disabled.
+- The build is under active development; bugs, crashes and errors are possible.
+  Keep backups of your saves and settings.
 - The master server is currently started occasionally for testing only; 24/7
   operation will be enabled after the stable game release. Details:
   [t.me/crashday](https://t.me/crashday).
-- Credits: [DXVK](https://github.com/doitsujin/dxvk) and
-  [CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix) by Fixik (Свинота).
+- Third-party projects: [DXVK](https://github.com/doitsujin/dxvk) (optional
+  third-party component) and
+  [CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix) (idea/base
+  for the widescreen fix). Their authors did not participate in Crashday Rev.
 - No source code is published. All files are proprietary — see
   [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
 
