@@ -14,6 +14,9 @@ Project: https://github.com/doitsujin/dxvk
 
 License: zlib
 
+The DXVK author and contributors did not participate in the development of
+Crashday Rev; DXVK is used only as an optional third-party component.
+
 This software is provided 'as-is', without any express or implied
 warranty. In no event will the authors be held liable for any damages
 arising from the use of this software.
@@ -79,10 +82,12 @@ Author: Fixik (Свинота)
 Project: https://github.com/fxkCD/CDRE_WidescreenFix
 
 Modtool contains an independent runtime implementation of the 16:9 / 21:9
-projection widescreen fix for Crashday 1.5.44, based on the approach of the
-CDRE_WidescreenFix project. The original project, its name and any related
-materials remain the property of their author and are credited here; no
-separate CDRE_WidescreenFix mod package is redistributed in this repository.
+projection widescreen fix for Crashday 1.5.44, based on the approach/ideas of
+the CDRE_WidescreenFix project. The author of CDRE_WidescreenFix did not
+participate in the development of Crashday Rev and is not affiliated with it;
+the original project, its name and related materials remain the property of
+their author and are credited here. No separate CDRE_WidescreenFix mod package
+is redistributed in this repository.
 
 --------------------------------------------------------------------------
 Rust components (cdnet transport and support crates)
