@@ -13,6 +13,7 @@
 
 **[⬇ Скачать последнюю сборку](https://github.com/AIkalIl/Crashday-Rev/releases/latest)** ·
 **[Журнал изменений](https://github.com/AIkalIl/Crashday-Rev/releases)** ·
+**[Telegram: t.me/crashday](https://t.me/crashday)** ·
 **[Лицензия](LICENSE)**
 
 </div>
@@ -53,7 +54,8 @@ Crashday 1.5.44. Modtool устанавливает и обновляет сов
 > Круглосуточная работа **24/7** будет включена только после выпуска стабильной
 > версии игры. До этого сервер может быть недоступен в любое время.
 > Серверная часть мастер-сервера в публичную сборку не входит — в сборке
-> находится только клиентский мод `master_server`.
+> находится только клиентский мод `master_server`. Подробности о включении
+> мастер-сервера и игре на нём — в Telegram: **[t.me/crashday](https://t.me/crashday)**.
 
 ## 📦 Публичные моды
 
@@ -62,7 +64,7 @@ Crashday 1.5.44. Modtool устанавливает и обновляет сов
 
 | Мод | Версия | По умолчанию | Что делает |
 |---|---:|:---:|---|
-| **master_server** | 1.17.8 | Включён | Клиентский мод нашего мастер-сервера: лобби до 16 игроков, чат с переводом, голос, эмоции, иконки, честный ping и синхронизация (серверная часть в сборку не входит) |
+| **master_server** | 1.17.8 | Включён | Клиентский мод нашего мастер-сервера: лобби до 16 игроков, чат с переводом, голос, эмоции, иконки, честный ping и синхронизация; серверная часть в сборку не входит, включение и подробности — [t.me/crashday](https://t.me/crashday) |
 | **folders** | 1.3.13 | Обязателен | Папки карт в выборе трассы, мультиплеере и редакторе; аккуратные имена и перенос карьерных трасс |
 | **portable** | 1.1.8 | Обязателен | Перенос сохранений, рекордов, реплеев и конфигурации из AppData в папку игры |
 | **Suspension fix** | 1.0.6 | Включён | Исправляет проваливание колёс и кузова при жёстких контактах и приземлениях |
@@ -175,6 +177,7 @@ to `crashday.exe` and run `modtool.exe`.
 - The master server is currently started occasionally for testing only; 24/7
   operation will be enabled after the stable game release. The server side is
   not included in the public build; only the client mod `master_server` ships.
+  Master server start details and playing on it: [t.me/crashday](https://t.me/crashday).
 - Credits: [DXVK](https://github.com/doitsujin/dxvk) by Philip Rebohle and
   contributors (zlib); widescreen fix inspired by
   [CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix) by Fixik
