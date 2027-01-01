@@ -43,7 +43,7 @@ One window for launching the game, managing mods, settings and updates.
 - 🔄 automatic update checks and installation;
 - 🛠 game file verification and repair;
 - ⚙ graphics, chat and interface settings;
-- 🌐 our master server (required) and local networking.
+- 🌐 community master server (required) and local networking.
 
 > The installed **Crashday** game (Steam version) is required.
 
@@ -81,12 +81,12 @@ One window for launching the game, managing mods, settings and updates.
 
 ### 📦 What's included
 
-- **Our master server (required, cannot be disabled)** — lobbies up to 16
+- **Community master server (required, cannot be disabled)** — lobbies up to 16
   players, chat with translation, voice, emotes, player icons and honest ping.
 - **Local game (LAN / direct connection)** — play through **Radmin VPN**,
   Hamachi, ZeroTier, Tailscale and other virtual LAN programs, or connect
   directly by IP.
-- **Steam multiplayer, our master server and local mode work simultaneously.**
+- **Steam multiplayer, the community master server and local mode work simultaneously.**
 - **Map folders** — convenient folders in track selection, multiplayer and the
   editor.
 - **Data transfer** — saves, records, replays and settings are stored in the game
@@ -110,7 +110,7 @@ One window for launching the game, managing mods, settings and updates.
 - **Multiplayer:** up to 16 players, chat with photos and emotes, translation,
   voice and voice typing, player icons, game rules selection, stable matches and
   host transfer; local LAN/direct-IP mode through Radmin VPN and other programs.
-  Steam multiplayer, our master server and local mode work simultaneously.
+  Steam multiplayer, the community master server and local mode work simultaneously.
 - **Modtool:** game file verification and repair, GitHub updates, convenient
   interface and help, required useful mods (map folders, data transfer, master
   server).
@@ -198,7 +198,7 @@ the networking rework, severe player desyncs are possible in online games.
 - 🔄 автоматическая проверка и установка обновлений;
 - 🛠 проверка и восстановление файлов игры;
 - ⚙ настройки графики, чата и интерфейса;
-- 🌐 наш мастер-сервер (обязателен) и локальная сеть.
+- 🌐 мастер-сервер сообщества (обязателен) и локальная сеть.
 
 > Для игры нужна установленная **Crashday** (Steam-версия).
 
@@ -236,12 +236,12 @@ the networking rework, severe player desyncs are possible in online games.
 
 ### 📦 Что входит в сборку
 
-- **Наш мастер-сервер (обязателен, не отключается)** — лобби до 16 игроков,
+- **Мастер-сервер сообщества (обязателен, не отключается)** — лобби до 16 игроков,
   чат с переводом, голос, эмоции, иконки и честный ping.
 - **Локальная игра (LAN / прямое подключение)** — играйте через **Radmin VPN**,
   Hamachi, ZeroTier, Tailscale и другие программы виртуальной локальной сети
   или подключайтесь напрямую по IP.
-- **Steam-мультиплеер, наш мастер-сервер и локальный режим работают одновременно.**
+- **Steam-мультиплеер, мастер-сервер сообщества и локальный режим работают одновременно.**
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
 - **Suspension fix** — колёса и кузов не проваливаются при контактах и приземлениях.
@@ -264,7 +264,7 @@ the networking rework, severe player desyncs are possible in online games.
 - **Мультиплеер:** до 16 игроков, чат с фото и эмоциями, перевод, голос и
   голосовой набор, иконки игроков, выбор правил игры, стабильные матчи и
   передача хоста; локальный режим LAN/direct-IP через Radmin VPN и другие
-  программы. Steam-мультиплеер, наш мастер-сервер и локальный режим работают
+  программы. Steam-мультиплеер, мастер-сервер сообщества и локальный режим работают
   одновременно.
 - **Modtool:** проверка и восстановление файлов игры, обновления через GitHub,
   удобный интерфейс и справка, обязательные полезные моды (папки карт, перенос
