@@ -12,10 +12,10 @@
 
 <br><br>
 
-**[⬇ Скачать](https://github.com/AIkalIl/Modtool/releases/latest)** ·
-**[Обновления](https://github.com/AIkalIl/Modtool/releases)** ·
+**[⬇ Download / Скачать](https://github.com/AIkalIl/Modtool/releases/latest)** ·
+**[Updates / Обновления](https://github.com/AIkalIl/Modtool/releases)** ·
 **[Telegram: t.me/crashday](https://t.me/crashday)** ·
-**[Лицензия](LICENSE)**
+**[License / Лицензия](LICENSE)**
 
 <br>
 
