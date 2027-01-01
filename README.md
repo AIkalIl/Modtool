@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Crashday Rev — Modtool & Public Mods" width="100%">
+<img src="assets/banner.svg" alt="Modtool — Public Mods" width="100%">
 
 <br>
 
@@ -11,8 +11,8 @@
 
 <br><br>
 
-**[⬇ Скачать](https://github.com/AIkalIl/Crashday-Rev/releases/latest)** ·
-**[Обновления](https://github.com/AIkalIl/Crashday-Rev/releases)** ·
+**[⬇ Скачать](https://github.com/AIkalIl/Modtool/releases/latest)** ·
+**[Обновления](https://github.com/AIkalIl/Modtool/releases)** ·
 **[Telegram: t.me/crashday](https://t.me/crashday)** ·
 **[Лицензия](LICENSE)**
 
@@ -27,8 +27,7 @@
 
 ## 🎮 О проекте
 
-**Crashday Rev** — набор улучшений и менеджер **Modtool** для Steam-версии
-Crashday. В одном окне: запуск игры, управление модами, настройки и обновления.
+**Modtool** — менеджер модов и улучшений для Steam-версии Crashday. В одном окне: запуск игры, управление модами, настройки и обновления.
 
 - ✅ удобное управление публичными модами;
 - 🔄 автоматическая проверка и установка обновлений;
@@ -59,7 +58,7 @@ Crashday. В одном окне: запуск игры, управление м
 
 ## 📚 Сторонние проекты
 
-Авторы этих проектов **не участвовали** в разработке Crashday Rev и не
+Авторы этих проектов **не участвовали** в разработке Modtool и не
 сотрудничают с проектом — они указаны только как источники идей и сторонних
 компонентов.
 
@@ -72,7 +71,7 @@ Crashday. В одном окне: запуск игры, управление м
 ## 💾 Установка
 
 1. Скачайте последнюю сборку в разделе
-   **[Releases](https://github.com/AIkalIl/Crashday-Rev/releases/latest)**.
+   **[Releases](https://github.com/AIkalIl/Modtool/releases/latest)**.
 2. Распакуйте архив рядом с установленной игрой.
 3. Запустите **`modtool.exe`**.
 4. При первом запуске разрешите игре доступ к сети, если Windows спросит.
@@ -109,16 +108,16 @@ Crashday. В одном окне: запуск игры, управление м
 > декомпиляция, обход проверок, коммерческое использование и обучение нейросетей
 > запрещены. Полный текст — в [`LICENSE`](LICENSE).
 
-- Официальный источник — только **[GitHub Releases](https://github.com/AIkalIl/Crashday-Rev/releases)**.
+- Официальный источник — только **[GitHub Releases](https://github.com/AIkalIl/Modtool/releases)**.
 - Скачивание со сторонних сайтов, зеркал и торрентов запрещено и небезопасно.
 - Crashday и её компоненты принадлежат их правообладателям.
 - Файлы предоставляются «как есть», без гарантий.
 
 ## 🌐 English summary
 
-**Crashday Rev** is a release repository for **Modtool** and public mods for
+**Modtool** is a mod manager and release repository for public mods for
 Crashday (Steam). Download the latest build from
-[Releases](https://github.com/AIkalIl/Crashday-Rev/releases/latest), unpack it next
+[Releases](https://github.com/AIkalIl/Modtool/releases/latest), unpack it next
 to the game and run `modtool.exe`.
 
 - Manage public mods, verify/repair game files, configure the game and install updates.
@@ -131,12 +130,12 @@ to the game and run `modtool.exe`.
 - Third-party projects: [DXVK](https://github.com/doitsujin/dxvk) (optional
   third-party component) and
   [CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix) (idea/base
-  for the widescreen fix). Their authors did not participate in Crashday Rev.
+  for the widescreen fix). Their authors did not participate in Modtool.
 - No source code is published. All files are proprietary — see
   [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
 
 <div align="center">
 
-**Crashday Rev · Modtool 1.04 · by Alkalll**
+**Modtool 1.04 · by Alkalll**
 
 </div>
