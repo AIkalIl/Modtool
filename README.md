@@ -51,8 +51,9 @@
 
 - **Наш мастер-сервер (обязателен, не отключается)** — лобби до 16 игроков,
   чат с переводом, голос, эмоции, иконки и честный ping.
-- **Локальная игра** — локальный режим через **Radmin VPN** и другие программы
-  (виртуальная локальная сеть или прямое подключение).
+- **Локальная игра (LAN / прямое подключение)** — играйте через **Radmin VPN**,
+  Hamachi, ZeroTier, Tailscale и другие программы виртуальной локальной сети
+  или подключайтесь напрямую по IP.
 - **Steam-мультиплеер, наш мастер-сервер и локальный режим работают одновременно.**
 - **Папки карт** — удобные папки в выборе трасс, мультиплеере и редакторе.
 - **Перенос данных** — сохранения, рекорды, реплеи и настройки хранятся в папке игры.
@@ -75,8 +76,9 @@
   DXVK (по желанию), Suspension fix.
 - **Мультиплеер:** до 16 игроков, чат с фото и эмоциями, перевод, голос и
   голосовой набор, иконки игроков, выбор правил игры, стабильные матчи и
-  передача хоста; локальный режим через Radmin VPN и другие программы.
-  Steam-мультиплеер, наш мастер-сервер и локальный режим работают одновременно.
+  передача хоста; локальный режим LAN/direct-IP через Radmin VPN и другие
+  программы. Steam-мультиплеер, наш мастер-сервер и локальный режим работают
+  одновременно.
 - **Modtool:** проверка и восстановление файлов игры, обновления через GitHub,
   удобный интерфейс и справка, обязательные полезные моды (папки карт, перенос
   данных, мастер-сервер).
@@ -124,6 +126,7 @@
 |---|---|
 | Ошибка проверки обновлений | Проверьте интернет и доступ к GitHub, нажмите «Повторить» |
 | Игра не запускается | Нажмите **«Проверить файлы»** в Modtool |
+| Нужно поиграть по локальной сети | Режим LAN или подключение по IP; можно через Radmin VPN, Hamachi, ZeroTier, Tailscale и другие программы |
 | Мигают текстуры с DXVK | Ограничьте FPS или выключите DXVK в списке модов |
 | Нужно перенести настройки | Скопируйте папку игры целиком |
 
@@ -162,9 +165,10 @@ to the game and run `modtool.exe`.
 
 - Manage public mods, verify/repair game files, configure the game and install updates.
   Our master server is a required part of the build and cannot be disabled.
-- Local multiplayer is available through Radmin VPN and similar programs
-  (virtual LAN or direct connection). Steam multiplayer, our master server and
-  local mode work simultaneously.
+- Local multiplayer (LAN / direct IP) works through Radmin VPN, Hamachi,
+  ZeroTier, Tailscale and similar virtual LAN programs; direct IP connection is
+  also supported. Steam multiplayer, our master server and local mode work
+  simultaneously.
 - Improvements cover both Steam mode (chat translation, lobby notices, chat UI,
   widescreen fix, music folder, crash fixes) and our master server (up to 16
   players, voice, emotes, player icons, game rules).
