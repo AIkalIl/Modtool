@@ -54,7 +54,19 @@
 > включён только после выхода стабильной версии игры. Подробности и анонсы —
 > в Telegram: **[t.me/crashday](https://t.me/crashday)**.
 
-### 🌐 Языки
+### 💻 Языки реализации
+
+| Язык | Где используется |
+|---|---|
+| C++ | игровое ядро, моды, Modtool, сетевой фасад |
+| Rust | сетевой клиент и мастер-сервер, протокол, сервер обновлений |
+| Python | сборка, патчи, проверки и служебные инструменты |
+| PowerShell | сборочные скрипты |
+| C | отдельные встроенные фичи (например, музыка) |
+
+> Нативный блок «Languages» в GitHub строится автоматически только по опубликованному исходному коду; исходники проекта закрыты и в репозиторий не входят.
+
+### 🌐 Языки интерфейса и документации
 
 | Что | Русский | English |
 |---|---|---|
@@ -200,7 +212,19 @@ One window for launching the game, managing mods, settings and updates.
 > **24/7** operation will be enabled after the stable game release. Details and
 > announcements: **[t.me/crashday](https://t.me/crashday)**.
 
-### 🌐 Languages
+### 💻 Implementation languages
+
+| Language | Used for |
+|---|---|
+| C++ | game core, mods, Modtool, network facade |
+| Rust | network client and master server, protocol, update server |
+| Python | build, patches, checks and helper tools |
+| PowerShell | build scripts |
+| C | selected built-in features (for example, music) |
+
+> GitHub's native "Languages" sidebar is generated automatically from published source code only; the project source is closed and is not part of this repository.
+
+### 🌐 Interface and documentation languages
 
 | What | Russian | English |
 |---|---|---|
