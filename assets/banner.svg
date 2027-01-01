@@ -20,7 +20,7 @@
     <polygon points="1040,46 1104,46 1052,120 1118,120 1000,268 1034,168 972,168" fill="url(#accent)" opacity="0.22"/>
     <polygon points="1136,46 1200,46 1148,120 1214,120 1096,268 1130,168 1068,168" fill="url(#accent)" opacity="0.13"/>
   </g>
-  <text x="72" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#ff8a3d">CRASHDay REV</text>
+  <text x="72" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#ff8a3d">MODTOOL</text>
   <text x="68" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="#ffffff">Modtool <tspan fill="#ff7a18">&amp;</tspan> Public Mods</text>
   <text x="72" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b8c6df">Менеджер модов, мультиплеер, автообновления и исправления для Crashday</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
