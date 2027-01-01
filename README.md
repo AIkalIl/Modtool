@@ -16,16 +16,22 @@
 **[Telegram: t.me/crashday](https://t.me/crashday)** ·
 **[Лицензия](LICENSE)**
 
+<br>
+
+**[Русский](#русский) · [English](#english)**
+
 </div>
 
 ---
+
+## Русский
 
 > [!IMPORTANT]
 > Здесь публикуются **только готовые сборки и краткая информация**. Исходный код не
 > публикуется. Использование файлов регулируется жёсткой проприетарной лицензией
 > ([`LICENSE`](LICENSE)): копирование, переупаковка, зеркала и модификация запрещены.
 
-## 🎮 О проекте
+### 🎮 О проекте
 
 **Modtool** — менеджер модов и улучшений для Steam-версии Crashday. В одном окне: запуск игры, управление модами, настройки и обновления.
 
@@ -47,7 +53,7 @@
 > включён только после выхода стабильной версии игры. Подробности и анонсы —
 > в Telegram: **[t.me/crashday](https://t.me/crashday)**.
 
-## 📦 Что входит в сборку
+### 📦 Что входит в сборку
 
 - **Наш мастер-сервер (обязателен, не отключается)** — лобби до 16 игроков,
   чат с переводом, голос, эмоции, иконки и честный ping.
@@ -63,7 +69,7 @@
   (60/120/144/165/240).
 - **Машина в меню** — выбор машины, деталей, цвета и колёс в главном меню.
 
-## ✨ Что изменено и улучшено
+### ✨ Что изменено и улучшено
 
 - **Чат:** плавная прокрутка, больше истории, кликабельные ссылки, аккуратные
   строки и фото, скрытие там, где чат мешает.
@@ -83,7 +89,7 @@
   удобный интерфейс и справка, обязательные полезные моды (папки карт, перенос
   данных, мастер-сервер).
 
-## 📚 Сторонние проекты
+### 📚 Сторонние проекты
 
 Авторы этих проектов **не участвовали** в разработке Modtool и не
 сотрудничают с проектом — они указаны только как источники идей и сторонних
@@ -95,7 +101,7 @@
   (Свинота); идея и база вайдскрин-фикса.
 - Сторонние компоненты — в [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
 
-## 💾 Установка
+### 💾 Установка
 
 1. Скачайте последнюю сборку в разделе
    **[Releases](https://github.com/AIkalIl/Modtool/releases/latest)**.
@@ -105,7 +111,7 @@
 
 Настройки, сохранения и моды сохраняются. Перед заменой файлов создаётся резервная копия.
 
-## 📦 Предыдущие сборки
+### 📦 Предыдущие сборки
 
 В разделе **[Releases](https://github.com/AIkalIl/Modtool/releases)** также
 доступна сборка **1.03** (перед 1.04), а также краткие списки изменений по
@@ -113,14 +119,14 @@
 мастер-сервер на ней может работать нестабильно или быть недоступен. В **1.04**
 после переделки сетевого кода возможны сильные рассинхронизации игроков в сети.
 
-## 🔄 Обновления
+### 🔄 Обновления
 
 - Нажмите **«Проверка обновлений»** вверху окна.
 - Обновления публикуются в **GitHub Releases** и проверяются на подлинность.
 - Перед установкой закройте игру; Modtool сам предложит перезапуск.
 - Настройки, сохранения, иконки и выбранные моды сохраняются.
 
-## 🛠 Частые вопросы
+### 🛠 Частые вопросы
 
 | Проблема | Решение |
 |---|---|
@@ -130,13 +136,13 @@
 | Мигают текстуры с DXVK | Ограничьте FPS или выключите DXVK в списке модов |
 | Нужно перенести настройки | Скопируйте папку игры целиком |
 
-## 🖥 Системные требования
+### 🖥 Системные требования
 
 - Windows 10 / 11
 - Crashday (Steam-версия)
 - Для DXVK — видеокарта с поддержкой Vulkan (опционально)
 
-## 📜 Лицензия
+### 📜 Лицензия
 
 > [!CAUTION]
 > **Все права защищены. Строгая проприетарная лицензия.**
@@ -149,41 +155,141 @@
 - Crashday и её компоненты принадлежат их правообладателям.
 - Файлы предоставляются «как есть», без гарантий.
 
-## 📦 Previous builds
+---
 
-The **1.03** build (before 1.04) is also available in Releases. Its networking
-code is more stable and well-tested, but the master server may be unstable or
-unavailable on it. In **1.04**, after the networking rework, severe player
-desyncs are possible in online games.
+## English
 
-## 🌐 English summary
+> [!IMPORTANT]
+> This repository publishes **finished builds and brief information only**. Source
+> code is not published. Use of the files is governed by the strict proprietary
+> license ([`LICENSE`](LICENSE)): copying, repackaging, mirrors and modification
+> are prohibited.
 
-**Modtool** is a mod manager and release repository for public mods for
-Crashday (Steam). Download the latest build from
-[Releases](https://github.com/AIkalIl/Modtool/releases/latest), unpack it next
-to the game and run `modtool.exe`.
+### 🎮 About the project
 
-- Manage public mods, verify/repair game files, configure the game and install updates.
-  Our master server is a required part of the build and cannot be disabled.
-- Local multiplayer (LAN / direct IP) works through Radmin VPN, Hamachi,
-  ZeroTier, Tailscale and similar virtual LAN programs; direct IP connection is
-  also supported. Steam multiplayer, our master server and local mode work
-  simultaneously.
-- Improvements cover both Steam mode (chat translation, lobby notices, chat UI,
-  widescreen fix, music folder, crash fixes) and our master server (up to 16
-  players, voice, emotes, player icons, game rules).
-- Short per-version change lists are published in Releases.
-- The build is under active development; bugs, crashes and errors are possible.
-  Keep backups of your saves and settings.
-- The master server is currently started occasionally for testing only; 24/7
-  operation will be enabled after the stable game release. Details:
-  [t.me/crashday](https://t.me/crashday).
-- Third-party projects: [DXVK](https://github.com/doitsujin/dxvk) (optional
-  third-party component) and
-  [CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix) (idea/base
-  for the widescreen fix). Their authors did not participate in Modtool.
-- No source code is published. All files are proprietary — see
-  [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
+**Modtool** is a mod and improvements manager for the Steam version of Crashday.
+One window for launching the game, managing mods, settings and updates.
+
+- ✅ convenient public mod management;
+- 🔄 automatic update checks and installation;
+- 🛠 game file verification and repair;
+- ⚙ graphics, chat and interface settings;
+- 🌐 our master server (required) and local networking.
+
+> The installed **Crashday** game (Steam version) is required.
+
+> [!WARNING]
+> The build is under active development: bugs, crashes and errors are possible.
+> Keep backups of your saves and settings.
+> After the 1.04 networking rework, severe player desyncs are possible in online
+> games; the 1.03 build has more stable, well-tested networking code.
+
+> **The master server is currently started occasionally for testing only.**
+> **24/7** operation will be enabled after the stable game release. Details and
+> announcements: **[t.me/crashday](https://t.me/crashday)**.
+
+### 📦 What's included
+
+- **Our master server (required, cannot be disabled)** — lobbies up to 16
+  players, chat with translation, voice, emotes, player icons and honest ping.
+- **Local game (LAN / direct connection)** — play through **Radmin VPN**,
+  Hamachi, ZeroTier, Tailscale and other virtual LAN programs, or connect
+  directly by IP.
+- **Steam multiplayer, our master server and local mode work simultaneously.**
+- **Map folders** — convenient folders in track selection, multiplayer and the
+  editor.
+- **Data transfer** — saves, records, replays and settings are stored in the game
+  folder.
+- **Suspension fix** — wheels and body no longer sink into the ground or objects
+  on hard cornering and landings.
+- **[DXVK](https://github.com/doitsujin/dxvk)** — improved graphics for modern
+  PCs, disabled by default. On RTX 40/50, limit FPS (60/120/144/165/240) if
+  textures flicker.
+- **Menu car** — choose the car, parts, colour and wheels in the main menu.
+
+### ✨ What's changed and improved
+
+- **Chat:** smooth scrolling, more history, clickable links, tidy rows and
+  photos, hidden on pages where it gets in the way.
+- **Chat translation:** choose the language and sources, translate mixed
+  messages, preserve colours — works in Steam mode too.
+- **Steam mode:** lobby system messages returned, menu, icon and crash fixes.
+- **Graphics and sound:** widescreen fix for wide screens (optional), improved
+  radar, adjustable draw distance, custom music, DXVK (optional), Suspension fix.
+- **Multiplayer:** up to 16 players, chat with photos and emotes, translation,
+  voice and voice typing, player icons, game rules selection, stable matches and
+  host transfer; local LAN/direct-IP mode through Radmin VPN and other programs.
+  Steam multiplayer, our master server and local mode work simultaneously.
+- **Modtool:** game file verification and repair, GitHub updates, convenient
+  interface and help, required useful mods (map folders, data transfer, master
+  server).
+
+### 📚 Third-party projects
+
+The authors of these projects **did not participate** in Modtool development
+and do not cooperate with the project — they are credited only as sources of
+ideas and third-party components.
+
+- **[DXVK](https://github.com/doitsujin/dxvk)** — Philip Rebohle (doitsujin) and
+  project contributors; used as an optional third-party component.
+- **[CDRE_WidescreenFix](https://github.com/fxkCD/CDRE_WidescreenFix)** — Fixik
+  (Свинота); idea and base for the widescreen fix.
+- Third-party components — in [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
+
+### 💾 Installation
+
+1. Download the latest build from
+   **[Releases](https://github.com/AIkalIl/Modtool/releases/latest)**.
+2. Unpack the archive next to the installed game.
+3. Run **`modtool.exe`**.
+4. Allow network access if Windows asks on first launch.
+
+Settings, saves and mods are preserved. A backup is created before files are
+replaced.
+
+### 📦 Previous builds
+
+The **1.03** build (before 1.04) is also available in
+**[Releases](https://github.com/AIkalIl/Modtool/releases)**, along with short
+change lists per version. Its networking code is more stable and well-tested,
+but the master server may be unstable or unavailable on it. In **1.04**, after
+the networking rework, severe player desyncs are possible in online games.
+
+### 🔄 Updates
+
+- Press **Check for updates** at the top of the window.
+- Updates are published on **GitHub Releases** and verified for authenticity.
+- Close the game before installing; Modtool will offer to restart itself.
+- Settings, saves, icons and selected mods are preserved.
+
+### 🛠 FAQ
+
+| Problem | Solution |
+|---|---|
+| Update check error | Check your internet and access to GitHub, then press Retry |
+| Game does not start | Press **Check files** in Modtool |
+| Want to play over LAN | Use LAN mode or connect by IP; you can use Radmin VPN, Hamachi, ZeroTier, Tailscale and other programs |
+| Textures flicker with DXVK | Limit FPS or disable DXVK in the mod list |
+| Need to move settings | Copy the whole game folder |
+
+### 🖥 System requirements
+
+- Windows 10 / 11
+- Crashday (Steam version)
+- For DXVK — a Vulkan-capable graphics card (optional)
+
+### 📜 License
+
+> [!CAUTION]
+> **All rights reserved. Strict proprietary license.**
+> Copying, distribution, mirroring, repackaging, modification, decompilation,
+> bypassing checks, commercial use and AI training are prohibited. Full text —
+> in [`LICENSE`](LICENSE).
+
+- The official source is **[GitHub Releases](https://github.com/AIkalIl/Modtool/releases)** only.
+- Downloading from third-party sites, mirrors and torrents is prohibited and unsafe.
+- Crashday and its components belong to their respective rightsholders.
+- Files are provided "as is", without warranties.
 
 <div align="center">
 
