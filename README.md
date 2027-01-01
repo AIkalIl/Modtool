@@ -106,7 +106,8 @@ manage public mods, tune settings and stay up to date.
 - **Chat:** smooth scrolling, more history, clickable links, tidy rows and
   photos, hidden on pages where it gets in the way.
 - **Chat translation:** choose the language and sources, translate mixed
-  messages, preserve colours — works in Steam mode too.
+  messages, slang and swearing without censorship, preserve colours — works in
+  Steam mode too.
 - **Steam mode:** lobby system messages returned, menu, icon and crash fixes.
 - **Graphics and sound:** widescreen fix for wide screens (optional), improved
   radar, adjustable draw distance, custom music, DXVK (optional), Suspension fix.
@@ -262,7 +263,8 @@ the networking rework, severe player desyncs are possible in online games.
 - **Чат:** плавная прокрутка, больше истории, кликабельные ссылки, аккуратные
   строки и фото, скрытие там, где чат мешает.
 - **Перевод чата:** выбор языка и источников, перевод смешанных сообщений,
-  сохранение цветов — работает и в Steam-режиме.
+  сленга и нецензурной лексики без смягчения, сохранение цветов — работает и
+  в Steam-режиме.
 - **Steam-режим:** возвращены системные сообщения лобби, исправлены меню,
   иконка и вылеты.
 - **Графика и звук:** вайдскрин-фикс для широких экранов (по желанию),
