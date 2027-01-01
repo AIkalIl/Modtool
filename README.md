@@ -68,7 +68,6 @@ One window for launching the game, managing mods, settings and updates.
 | PowerShell | build scripts |
 | C | selected built-in features (for example, music) |
 
-> GitHub's native "Languages" sidebar is generated automatically from published source code only; the project source is closed and is not part of this repository.
 
 ### 🌐 Interface and documentation languages
 
@@ -225,7 +224,6 @@ the networking rework, severe player desyncs are possible in online games.
 | PowerShell | сборочные скрипты |
 | C | отдельные встроенные фичи (например, музыка) |
 
-> Нативный блок «Languages» в GitHub строится автоматически только по опубликованному исходному коду; исходники проекта закрыты и в репозиторий не входят.
 
 ### 🌐 Языки интерфейса и документации
 
